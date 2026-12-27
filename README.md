@@ -140,6 +140,16 @@ A skill is a `SKILL.md` file — written instructions for how an AI should do a 
 
 The base collection comes from the [awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) community catalog (MIT) — 907 original skills plus curated open-source imports, with full credit to each skill's original author. Mr Hasan YT's contribution: the searchable index, the safety-reviewed ⭐ curated 150, and this Bengali+English packaging.
 
+---
+
+## 🔎 খুঁজে পাওয়ার জন্য / Find Us — Keywords & Hashtags
+
+**Keywords:** AI skills, ChatGPT skills, Gemini skills, Claude Code skills, Muse skills, Muse AI skills, agent skills, AI agent skills, prompt engineering, free AI skills, SKILL.md, Custom GPT, Gemini Gem, AI prompts, coding skills, Android development skills
+
+#AISkills #ClaudeCode #ClaudeSkills #ChatGPT #ChatGPTSkills #GeminiAI #GeminiSkills #MuseAI #AgentSkills #AIAgents #PromptEngineering #FreeAISkills #CustomGPT #GeminiGem #SKILLmd #AIPrompts #CodingSkills #AndroidDev #Kotlin #JetpackCompose #VideoEditing #SocialMedia #SEO #MrHasanYT #HASANApps #Bangladesh #OpenSource #AwesomeList
+
+> Searching for **ChatGPT skills**, **Gemini skills**, **Claude Code skills** or **AI agent skills**? This library has 3,500 of them — free, with ⭐ 150 curated suggestions by Mr Hasan YT.
+
 ## 👑 Mr Hasan YT
 
 <div align="center">

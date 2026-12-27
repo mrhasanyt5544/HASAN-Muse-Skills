@@ -33,8 +33,15 @@ bangla
 bengali
 free
 awesome-list
+claude-code
 ```
 
 ## Social preview image
 
 Use `assets/banner.webp` (convert to PNG if GitHub asks) — Settings → Social preview → Upload an image.
+
+## Hashtags / Keywords (share করার সময়)
+
+#AISkills #ClaudeCode #ClaudeSkills #ChatGPT #ChatGPTSkills #GeminiAI #GeminiSkills #MuseAI #AgentSkills #AIAgents #PromptEngineering #FreeAISkills #CustomGPT #GeminiGem #SKILLmd #AIPrompts #CodingSkills #AndroidDev #Kotlin #JetpackCompose #VideoEditing #SocialMedia #SEO #MrHasanYT #HASANApps #Bangladesh #OpenSource #AwesomeList
+
+**Keywords:** AI skills, ChatGPT skills, Gemini skills, Claude Code skills, Muse skills, Muse AI skills, agent skills, AI agent skills, prompt engineering, free AI skills, SKILL.md, Custom GPT, Gemini Gem, AI prompts, coding skills, Android development skills
