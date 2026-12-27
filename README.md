@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.webp" alt="HASAN Muse Skills — 3,500 AI Skills, 150 Curated, Free for Everyone, by Mr Hasan YT" width="100%">
+<img src="assets/banner.svg" alt="HASAN Muse Skills — 3,500 AI Skills, 150 Curated, Free for Everyone, by Mr Hasan YT" width="100%">
 
 # 🔥 HASAN Muse Skills
 
@@ -47,7 +47,7 @@ Coding · Android · Design · Video Editing · ছবি Edit · Social Media �
 | [`skills-imported/`](skills-imported/) | Community থেকে আনা skill / Curated community imports | 2,593 |
 | [`index.json`](index.json) | সব skill-এর searchable তালিকা — নাম, বর্ণনা, path / Searchable index of every skill | 3,500 |
 | [`CURATED-150.md`](CURATED-150.md) | ⭐ যাচাই করা সেরা ১৫০টা / The vetted curated 150 | 150 |
-| [`assets/banner.webp`](assets/banner.webp) | Black & Gold hero banner | — |
+| [`assets/banner.svg`](assets/banner.webp) | Black & Gold hero banner | — |
 
 **মোট / Total: 3,500 skills** — Android app বানানো থাইকা video edit, ছবি design, social post, SEO, লেখালেখি, automation — প্রায় সব কাজের skill এক library-তে।
 
